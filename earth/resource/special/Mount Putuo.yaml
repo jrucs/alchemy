@@ -1,0 +1,19 @@
+card:
+  name: Mount Putuo
+  type: Resource
+  text:
+    - Tap to create 🜃 equal to the number of creatures you control.
+    - "However innumerable sentient beings are, I vow to save them." -Bodhisattva Vow
+  prompt:
+    - Paint a futuristic buddhist temple on Mount Putuo.
+    - It should be an oil painting with brush strokes and canvas texture visible.
+    - The entire card, background and the image should look painted in the style of Bierstadt.  The text should look hand lettered.
+    - Use exactly the alchemy symbols specified for the text.  Do not replace them with any other symbol.
+    - Use a 11:19 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - The image should cover the entire card.
+    - There should be a box overlaid on the image for text.
+    - The name goes in the upper left.
+    - The type goes in the bottom right.
+    - The background of the card should be green.  It should have intricate detail and shading.

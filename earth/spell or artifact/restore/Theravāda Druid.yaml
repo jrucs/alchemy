@@ -1,0 +1,22 @@
+card:
+  name:Theravāda Druid
+  type: Creature
+  cost: 🜃
+  combat: 0/2
+  text:
+    - Tap to take a card from any discard and put it on top of that player's deck.
+    - "Death could be said to be birth at the same time… The moment something ends, the next birth takes place naturally. So death is the re-creating of birth." -Chögyam Trungpa
+  prompt:
+    - Paint a shao lin monk mixed with a druid.  He's cross legged, levitating in a mossy forest like the Hoh Rain Forest.
+    - It should be an oil painting with brush strokes and canvas texture visible.
+    - The entire card, background and the image should look painted in the style of Bierstadt.  The text should look hand lettered.
+    - Use exactly the alchemy symbols specified for the text.  Do not replace them with any other symbol.
+    - Use a 11:19 aspect ratio for the output image
+    - The card should have a black border.
+    - The card should fill the remainder of the space.
+    - The image should cover the entire card.
+    - There should be a box overlaid on the image for text.
+    - The name goes in the upper left.
+    - The cost goes in the lower left.  That uses the alchemical symbol for earth which is an upside down triangle with a line through it.
+    - The type goes in the bottom right follow by a - and the combat.
+    - The background of the card should be green.  It should have intricate detail and shading.
